@@ -1,0 +1,26 @@
+.card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.delete {
+    padding: 0.3rem 0.8rem;
+    border: 1px solid #d9534f;
+    border-radius: 6px;
+    background: #fff;
+    color: #d9534f;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.delete:hover {
+    background: #d9534f;
+    color: #fff;
+}
