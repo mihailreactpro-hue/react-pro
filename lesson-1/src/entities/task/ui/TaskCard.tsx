@@ -1,0 +1,19 @@
+import type { Task } from "../model/types";
+import styles from "./TaskCard.module.css";
+
+type Props = {
+  task: Task,
+  onDelete: (id: string) => void,
+};
+
+export function TaskCard({ task, onDelete }: Props) {
+    return (
+      <div className={styles.card}>
+        <p>{task.title}</p>
+        <p>{task.completed ? "Выполнено" : "В процессе"}</p>
+        <button type="button" className={styles.delete} onClick={() => onDelete(task.id)}>
+          Удалить
+        </button>
+      </div>
+    );
+}
